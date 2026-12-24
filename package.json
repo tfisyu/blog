@@ -8,7 +8,10 @@
 		"start": "node dist/index.js",
 		"seed": "yarn build && node dist/seed.js"
 	},
+	"keywords": [],
+	"author": "",
 	"license": "MIT",
+	"type": "commonjs",
 	"dependencies": {
 		"dotenv": "^18.0.10",
 		"express": "^5.3.0",

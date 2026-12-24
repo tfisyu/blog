@@ -1,0 +1,22 @@
+GET http://localhost:5000/api/posts
+###
+POST http://localhost:5000/api/posts
+Content-Type: application/json
+
+{
+  "title": "a IA vai nos substituir?",
+  "content": "pode ser que sim ou que não, mas por ora é melhor garantir seu emprego",
+  "author": "eu"
+}
+###
+PUT http://localhost:5000/api/posts/1
+Content-Type: application/json
+
+{
+  "title": "aliens existem?",
+  "content": "talvez"
+}
+
+###
+
+DELETE http://localhost:5000/api/posts/1
